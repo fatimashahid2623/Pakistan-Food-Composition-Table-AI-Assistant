@@ -1,0 +1,7 @@
+gradio>=6.0,<7
+groq>=1.0,<2
+faiss-cpu>=1.9
+fastembed>=0.7,<1
+rank-bm25==0.2.2
+pypdf>=5.0
+numpy>=1.26
